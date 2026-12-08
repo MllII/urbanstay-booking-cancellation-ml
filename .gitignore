@@ -1,0 +1,16 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Артефакты модели
+urbanstay_model_artifacts/
+*.joblib
+*.pkl
+
+# Данные datasets/
+*.csv
+
+# Прочее
+__pycache__/
+*.pyc
+.DS_Store
